@@ -145,6 +145,7 @@
   "bth.comment.chat": "-----Chat Messages-----",
   "bth.chat.first_start_message": "Welcome to Beyond the Horizon! Press 'J' to open the quest book.",
   "bth.chat.no_bounty": "You don't have an active bounty in your inventory for capturing this entity.",
+  "bth.chat.ars_turret_only": "Ars spells can only be cast from spell turrets and runes.",
 
   "bth.comment.bountiful": "-----Bountiful-----",
   "bountiful.bounty.turnin": "Fulfill your bounty by right-clicking on a bounty board.",
