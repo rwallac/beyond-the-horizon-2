@@ -16,6 +16,18 @@ RecipeViewerEvents.removeEntries('item', event => {
     'ae2:facade',
     'ae2:silicon',                                      // replaced by oritech silicon
     'aether:aether_portal_frame',
+    'ars_elemental:spell_horn',                         // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:amplify_arrow',                        // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_eye',                       // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_fishing_rod',               // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_gauntlet',                  // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_mirror',                    // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_sword',                     // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:pierce_arrow',                         // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:spell_bow',                            // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:spell_crossbow',                       // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:split_arrow',                          // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:wand',                                 // hand casting is disabled, see ars_turret_only.js
     'autumnity:pancake',                                // replaced by Supplementaries pancake
     // 'alexscaves:sulfur_dust',
     // 'bbb:rope',

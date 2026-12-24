@@ -29,6 +29,18 @@ ServerEvents.recipes(event => {
     'aether:skyroot_piston',
     'aether:swet_lead',
     // 'alexscaves:gunpowder_from_sulfur',
+    'ars_elemental:spell_horn',                         // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_eye',                       // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_fishing_rod',               // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_gauntlet',                  // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_mirror',                    // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:enchanters_sword',                     // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:imbuement_amplify_arrow',              // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:imbuement_pierce_arrow',               // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:imbuement_split_arrow',                // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:spell_bow',                            // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:spell_crossbow',                       // hand casting is disabled, see ars_turret_only.js
+    'ars_nouveau:wand',                                 // hand casting is disabled, see ars_turret_only.js
     'ars_nouveau:drygmy_charm',
     'ars_nouveau:whirlisprig_charm',
     'autumnity:pancake',                                // replaced by Supplementaries pancake

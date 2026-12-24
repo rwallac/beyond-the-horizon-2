@@ -482,8 +482,16 @@ file = "kubejs/data/alshanex_familiars/worldgen/structure_set/origin_island.json
 hash = "e10737994f05f0eff8058888412d8364c0ab53cf2142a5b0c8111b9711216c2c"
 
 [[files]]
+file = "kubejs/data/ars_elemental/recipe/mirror_shield_3.json"
+hash = "4f216754511183841ff57e495be0162d5ba1fc612fc21826f94c44c2c8710a0d"
+
+[[files]]
 file = "kubejs/data/ars_nouveau/kubejs/recipe_schema/enchanting_apparatus.json"
 hash = "a47a05cc96050624a72e81d56d3104caf15e4035c0ba33cfde852beeda090bfc"
+
+[[files]]
+file = "kubejs/data/ars_nouveau/recipe/reactive_1.json"
+hash = "7c3147a153a3e21379df58477ff0bc0a94fdd399fd8c099203f34e201637c88a"
 
 [[files]]
 file = "kubejs/data/ars_nouveau/worldgen/structure_set/wilden_den_set.json"
@@ -1551,7 +1559,7 @@ hash = "945b24f462fd56196c77de7590a7f8a7388f8011ff839c0616d3e46d4bbb3239"
 
 [[files]]
 file = "kubejs/server_scripts/ars_turret_only.js"
-hash = "e9f76ef017769ec7e19464f8d06149636744ff963a6f2a7098844e424e137e98"
+hash = "5ba180d276ea26e26e1bab23ebe9d4c15ba0f20b8ddba7533dc5f3887307db1b"
 
 [[files]]
 file = "kubejs/server_scripts/block_events.js"
@@ -1591,7 +1599,7 @@ hash = "c15e9ec4d6457ec9b51aa2021b367248c589930da7e1a5078a4e7c61c7f27f05"
 
 [[files]]
 file = "kubejs/server_scripts/loot_tables/remove.js"
-hash = "a6792548896aef5588273f2c0aba7e7dc76fc07a0ec502af680914d87483ee28"
+hash = "15434d09349ce477967ef3a30a9672ab78aebac5e7500e0760407558be898245"
 
 [[files]]
 file = "kubejs/server_scripts/loot_tables/replace.js"
@@ -1615,7 +1623,7 @@ hash = "f8fe3bafebbdaa3250686120b3dfaacfe8bf40a9fe5b8e041111bacacfa1e91f"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_viewer/remove_item.js"
-hash = "f75774db6e9d6389966b079b5b3bb2fc6ad7661eb7456cc3d6ed3e03a91801f6"
+hash = "6908809ff7d79252ccaf412200d0596ad2214e46d7bf3632871fd7303fca1424"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/ae2.js"
@@ -1667,7 +1675,7 @@ hash = "c2db67a0614bfbac3dae68f4b4501b14da09017e742286c7d83b5426563d5078"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "589cbc8f4955f7c9865a9aa12252c193803453c17a425ef0bf07c909aa0e4687"
+hash = "9f0545886c4b92b79d8e77b8b4af20b5eff56e82c6adcdc3ff2bd429e8a1769b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"

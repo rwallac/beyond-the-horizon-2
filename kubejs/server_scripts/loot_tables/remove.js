@@ -16,4 +16,11 @@ LootJS.modifiers((event) => {
   event.removeGlobalModifiers("@plushie_buddies");
   event.removeGlobalModifiers("@plushies");
 
+  // Spell arrows only work with the spell bow, which is removed (see ars_turret_only.js)
+  event
+    .addTableModifier(/.*/)
+    .removeLoot('ars_nouveau:amplify_arrow')
+    .removeLoot('ars_nouveau:pierce_arrow')
+    .removeLoot('ars_nouveau:split_arrow');
+
 });

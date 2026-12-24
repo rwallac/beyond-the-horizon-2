@@ -1,0 +1,9 @@
+{
+  "type": "ars_nouveau:reactive_enchantment",
+  "pedestalItems": [
+    {
+      "item": "minecraft:barrier"
+    }
+  ],
+  "sourceCost": 3000
+}

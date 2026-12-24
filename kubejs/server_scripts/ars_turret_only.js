@@ -6,6 +6,11 @@
  * Players cannot cast Ars spells themselves (spell books, wands, bows, swords, Reactive gear, horns).
  * Turrets, runes, mobs and rituals are untouched, and spell books can still write spells to parchment.
  * Iron's Spells is a separate system and is not affected.
+ *
+ * Gear that only exists for hand casting is also removed: recipes in recipes/remove.js, JEI entries in
+ * recipe_viewer/remove_item.js and spell arrows in loot_tables/remove.js. The checks below still cover any
+ * that already exist in a world. Reactive I needs a barrier (data/ars_nouveau/recipe/reactive_1.json) instead
+ * of being removed, because the Ars guide book crashes on that page if the recipe is missing.
  */
 if (Platform.isLoaded('ars_nouveau')) {
   // Items a player may still cast from. Remove the tome to block loot tomes too.
